@@ -1,0 +1,38 @@
+
+1. INT
+--------------------------------------------------------------------
+El máximo entero de C es: 2147483647
+El mínimo entero de C es: -2147483648
+
+Si al máximo entero le sumamos 1, se rebalsa y obtenemos el mínimo.
+Si al mínimo entero le restamos 1, se rebalsa y obtenemos el máximo.
+
+
+2. FLOAT
+--------------------------------------------------------------------
+Los float se declaran con la f al final, por ejemplo:
+float pi = 3.14f;
+
+Todos los float son redondeados y presentan problemas de redondeo a partir de las 8 o 9 cifras decimales.
+
+Si utilizamos el placeholder %f se imprimirán 6 cifras decimales por defecto.
+Si utilizamos el placeholder %.pf se imprimirán p cifras decimales.
+
+Miremos el siguiente ejemplo, tenemos un número de 19 cifras decimales, lo declaramos así:
+float decimal = 0.1234567890123456789f;
+
+Veremos ahora cómo se imprime el número según la cantidad de cifras decimales pedidas:
+ 0 cifras: 0
+ 3 cifras: 0.123
+ 4 cifras: 0.1235
+16 cifras: 0.1234567910432816
+40 cifras: 0.1234567910432815551757812500000000000000
+
+
+3. OPERADORES
+--------------------------------------------------------------------
+Si dividimos dos int a/b podemos almacenar el resultado en una variable de tipo int o de tipo float.
+Esta última resulta inútil, dado que el resultado de la operación está truncado. Esto quiere decir que
+no se redondea para arriba, siempre se redondea para abajo (o más fácil de entender, se desprecia la
+parte decimal). Ejemplo: 10/6 = 1.00000... cuando en realidad da 1.66...
+
